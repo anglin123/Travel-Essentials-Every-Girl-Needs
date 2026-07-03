@@ -1,0 +1,14 @@
+{
+  "name": "travel-essentials-every-girl-needs",
+  "version": "1.0.0",
+  "description": "Premium cinematic 3D lifestyle and travel blog website for female travelers",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
